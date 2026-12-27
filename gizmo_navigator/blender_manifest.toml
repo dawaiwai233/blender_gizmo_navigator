@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "gizmo_navigator"
+version = "1.37.0"
+name = "Gizmo Navigator"
+tagline = "Walk, fly, orbit and adjust lenses with gizmos or shortcuts"
+maintainer = "dawaiwai233"
+type = "add-on"
+tags = ["3D View"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".*", "*.zip"]
